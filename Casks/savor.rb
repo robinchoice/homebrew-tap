@@ -1,9 +1,9 @@
 cask "savor" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.51"
-  sha256 arm:   "4aa29d1b4777a3bde755d832af48df76d60ff2650086c7775777ed6b3f00a4e0",
-         intel: "4a0472670b8b8c5dcac8df490b3e4afcf78ca5a685161fbdab3196e24b964064"
+  version "0.6.52"
+  sha256 arm:   "d031b70e402b49a2037739f27692d96bebf8e43ca2fe5581c145419b5183b845",
+         intel: "bcfa07d64ad952a954809d8be17346f2d241da0a996b6440a55ce1c1fb0740c0"
 
   url "https://github.com/robinchoice/savor/releases/download/v#{version}/Savor-#{version}-#{arch}.dmg",
       verified: "github.com/robinchoice/savor/"
